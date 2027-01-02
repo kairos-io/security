@@ -1,1 +1,10 @@
-null
+[
+  {
+    "repo": "kairos-io/hadron",
+    "number": 1047,
+    "title": "chore(deps): bump golang.org/x/text from 0.37.0 to 0.39.0 in /tests",
+    "author": "app/dependabot",
+    "url": "https://github.com/kairos-io/hadron/pull/1047",
+    "source": "dependabot"
+  }
+]
