@@ -1,3 +1,48 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "key": "kairos-io/hadron|golang.org/x/text",
+      "repo": "kairos-io/hadron",
+      "package": "golang.org/x/text",
+      "branch": "",
+      "prNumber": 1047,
+      "prURL": "https://github.com/kairos-io/hadron/pull/1047",
+      "state": "open",
+      "bump": {
+        "package": "golang.org/x/text",
+        "to": "0.39.0"
+      },
+      "severity": "high",
+      "source": "dependabot",
+      "kind": "direct",
+      "createdRun": "https://github.com/kairos-io/security/actions/runs/53097858905",
+      "lastActionRun": "https://github.com/kairos-io/security/actions/runs/53097858905",
+      "seenComments": [
+        "IC_kwDOPDb_V88AAAAB7TP6fg",
+        "IC_kwDOPDb_V88AAAAB7Tk-eQ",
+        "IC_kwDOPDb_V88AAAAB7TlYQA"
+      ],
+      "history": [
+        {
+          "run": "https://github.com/kairos-io/security/actions/runs/53097858905",
+          "action": "nudged"
+        },
+        {
+          "run": "https://github.com/kairos-io/security/actions/runs/53097858905",
+          "action": "reacted",
+          "detail": "none to IC_kwDOPDb_V88AAAAB7TP6fg"
+        },
+        {
+          "run": "https://github.com/kairos-io/security/actions/runs/53257421045",
+          "action": "reacted",
+          "detail": "none to IC_kwDOPDb_V88AAAAB7Tk-eQ"
+        },
+        {
+          "run": "https://github.com/kairos-io/security/actions/runs/53257421045",
+          "action": "reacted",
+          "detail": "none to IC_kwDOPDb_V88AAAAB7TlYQA"
+        }
+      ]
+    }
+  ]
 }

@@ -1,18 +1,20 @@
 {
-  "generatedAt": "2026-09-10",
+  "generatedAt": "2027-01-02",
   "model": "gemma-4-e2b-it",
   "aiAvailable": true,
   "focus": [
-    "04f74d7a16b9a6d3e8d6225850dc319bc7a437a02e80ef2ce6e516ed52429007",
-    "12d230967368fe81b291e4e330dd55f4f72a465db314c39d5c0b63dd81c8d4d2",
-    "20d4343c379808ad770727b8cbbf5dd3230f5af258f4e66215667a7d0e25502d",
-    "be5ccd1aeae3e5f72a68426ebdc3c14a30b542f8de71b9b8b13738c3acf80092"
+    "4a69eee832d30aac0ddb8ae8a7d0305f9b19f5a819ea0722a6b093aa61f5ee04",
+    "4c5da87358f8ebd65bd899ac75bdc11b43683a8b7f785b893a18eb15322308a6",
+    "6232e052353db9901875cc5e286490825d80fc5f16297185d2f092e275ead489",
+    "95ed275b3190fbf16d9b7eac4720a72c7dd5a1cda793683d7f85d62accf3d5c9",
+    "cf937b3920c8c679732c2c091f633b87c71377009eeebfac878fb29b398013a9"
   ],
   "summaries": {
-    "04f74d7a16b9a6d3e8d6225850dc319bc7a437a02e80ef2ce6e516ed52429007": "High severity vulnerability in expat package (CVE-2026-76957).",
-    "12d230967368fe81b291e4e330dd55f4f72a465db314c39d5c0b63dd81c8d4d2": "High severity vulnerability in rsync package (CVE-2026-53789).",
-    "20d4343c379808ad770727b8cbbf5dd3230f5af258f4e66215667a7d0e25502d": "High severity vulnerability in expat package (CVE-2026-76956).",
-    "be5ccd1aeae3e5f72a68426ebdc3c14a30b542f8de71b9b8b13738c3acf80092": "High severity vulnerability in rsync package (CVE-2026-70457)."
+    "4a69eee832d30aac0ddb8ae8a7d0305f9b19f5a819ea0722a6b093aa61f5ee04": "High severity vulnerability (CVE-2026-162103) in html-minifier-terser.",
+    "4c5da87358f8ebd65bd899ac75bdc11b43683a8b7f785b893a18eb15322308a6": "High severity vulnerability (CVE-2026-162110) in html-minifier-terser.",
+    "6232e052353db9901875cc5e286490825d80fc5f16297185d2f092e275ead489": "High severity vulnerability (CVE-2026-145165) in domutils.",
+    "95ed275b3190fbf16d9b7eac4720a72c7dd5a1cda793683d7f85d62accf3d5c9": "High severity vulnerability (CVE-2026-56852) in golang.org/x/text.",
+    "cf937b3920c8c679732c2c091f633b87c71377009eeebfac878fb29b398013a9": "High severity vulnerability (CVE-2026-145164) in domutils."
   },
-  "narrative": "Focus on the four high-severity findings affecting the 'expat' and 'rsync' packages, as these represent the most critical immediate risks."
+  "narrative": "Focus on the five high-severity vulnerabilities identified across the `html-minifier-terser`, `domutils`, and `golang.org/x/text` packages. These findings require immediate attention due to their high severity ratings."
 }
